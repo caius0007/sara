@@ -1,6 +1,6 @@
 let sara = 0
 
-while (sara < 1000000000000) {
+while (sara < Infinity) {
     console.log('ich liebe Sara.');
     sara++;
 }
